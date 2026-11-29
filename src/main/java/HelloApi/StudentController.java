@@ -27,5 +27,6 @@ public class StudentController
     public Student add(@RequestBody Student student)
     {
         students.add(student);
+        return student;
     }
 }
